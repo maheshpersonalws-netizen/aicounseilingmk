@@ -11,6 +11,7 @@ The main goal of this project was to build something that actually helps student
 Instead of a generic chatbot, this is a web app with a structured questionnaire, an automated lead scoring/classification engine, a local database, and a direct Google Sheets sync.
 
 ---
+<img width="1832" height="863" alt="Screenshot 2026-08-22 220226" src="https://github.com/user-attachments/assets/0002ba88-d03a-4d1a-8f61-2df20df6af93" />
 
 ## 🛠️ How It's Structured
 
