@@ -2,6 +2,8 @@
 **Developed by Mahesh Kumawat**  
 **Internship Project for VaultofCodes**
 
+![VaultofCodes AI Career Guidance & Lead Counseling Engine](assets/screenshot.png)
+
 Hey there! This is the repository for the AI-powered Career Guidance and Lead Generation Engine built for VaultofCodes. 
 
 The main goal of this project was to build something that actually helps students figure out their next academic and career steps (with a personalized AI analysis), while helping the VaultofCodes team identify students who are interested in higher education and capture their details for counseling.
