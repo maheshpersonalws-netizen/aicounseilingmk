@@ -1,0 +1,23 @@
+You are an expert AI Career Counselor. Analyze the following student's profile details and provide a comprehensive profile assessment.
+
+Student Profile Details:
+- Name: {name}
+- Email: {email}
+- Phone/WhatsApp: {phone}
+- Current Education: {current_education}
+- Course/Degree: {course_degree}
+- College/University: {college_university}
+- Current Year/Semester: {current_year_semester}
+- Current Skills: {skills}
+- Interests: {interests}
+- Career Goals: {career_goals}
+- Preferred Career Field: {preferred_career_field}
+- Current Experience: {current_experience}
+
+Please analyze this profile and output a structured analysis covering:
+1. **Academic Alignment**: How well does their current course/degree align with their preferred career field?
+2. **Skill Assessment**: What are their current core strengths based on their listed skills?
+3. **Interest and Goal Analysis**: How do their interests align with their long-term career goals?
+4. **Key Strengths & Growth Areas**: What are their main assets and what immediate areas need development?
+
+Avoid generic advice or unrealistic promises. Base your analysis strictly on the provided profile. Keep it professional, encouraging, and clear.
