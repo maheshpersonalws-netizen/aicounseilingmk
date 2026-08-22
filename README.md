@@ -2,7 +2,7 @@
 **Developed by Mahesh Kumawat**  
 **Internship Project for VaultofCodes**
 
-![VaultofCodes AI Career Guidance & Lead Counseling Engine](./assets/screenshot.png)
+
 
 Hey there! This is the repository for the AI-powered Career Guidance and Lead Generation Engine built for VaultofCodes. 
 
